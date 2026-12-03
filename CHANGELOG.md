@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.4 — 2026-12-03
+- Go deeper: 511 optional chapters under the 162 stops (about 135,000 words), each tagged with a topic and played from recorded narration.
+
 ## 0.3.3 — 2026-11-18
 - Privacy page at /privacy.html (the privacy policy link for TestFlight). No change to the app itself.
 
