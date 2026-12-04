@@ -6,7 +6,7 @@ This folder turns the narration tracks (22 overviews, 162 stops, and each stop's
 
 | File | What it is |
 |---|---|
-| `tracks.json` | All narration text, one entry per track (made by `build.py`; chapter tracks are named like `fidi-01-d2`) |
+| `tracks.json` | All narration text, one entry per track (made by `build.py`; chapter tracks are named like `fidi-01-d2`). At the end come the short wander mode cues: `cue-300-ne` ("About three hundred feet to the northeast."), `fidi-01-name` (the stop's title) and `fidi-01-more` ("More about" the stop) |
 | `sample.txt` | A ~75-second bakeoff passage: Wall Street, the 1920 bombing, Bethesda |
 | `render_kokoro.py` | Open-weights neural voice (Kokoro-82M). Linux/GPU; also runs on CPU, more slowly |
 | `render_mac.py` | macOS built-in voices, including downloaded Premium ones. Nothing to install |

@@ -19,7 +19,7 @@ SPEAK_FIX = [
     (r"\b(East |West )?Houston Street", lambda m: (m.group(1) or "") + "Howston Street"),
     (r"Haughwout", "Howut"), (r"Spuyten Duyvil", "Spy-ten Dyvil"), (r"Loisaida", "Lo-ee-sigh-da"),
     (r"Nuyorican", "New-yo-rican"), (r"\bBC\b", "B.C."), (r"\bTKTS\b", "T K T S"), (r"\bBNY\b", "B N Y"),
-    (r"\bCBGB\b", "C B G B"),
+    (r"\bCBGB\b", "C B G B"), (r"\b9/11\b", "September 11th"),
 ]
 
 def to_speech(t):
