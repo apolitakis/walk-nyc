@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — 2026-12-15
+- Wander (GPS) mode: whenever nothing is playing, it plays the nearest stop you haven't heard from any tour, after a cue like "About three hundred feet to the northeast. Trinity Church." With nothing new in range it plays unheard Go deeper chapters nearby. Settings: Wander range, and Wander: include stops I've already heard.
+- 428 recorded cue clips for Wander mode (uploaded to R2 on 2026-12-15).
+- Fixes from a simulated-GPS test: restarting Wander no longer marks the last stop as just finished, the nearby list hides the stop that's playing, Next skips the stop being announced, stops start from the top, no distance cue under 150 ft.
+- The phone voice says "September 11th" for "9/11".
+
 ## 0.3.4 — 2026-12-03
 - Go deeper: 511 optional chapters under the 162 stops (about 135,000 words), each tagged with a topic and played from recorded narration.
 
